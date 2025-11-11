@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="spotify_icon.png">
+    <title>spotify-web player:music for everyone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@100&family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,500&family=Roboto:wght@300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="sidebar-nav">
+                <ul class="nav-ul">
+                    <li style="margin-right:8px;"><i class="fa-brands fa-spotify "></i></li>
+                    <li>spotify</li>
+                </ul>
+                <ul class="nav-ul">
+                    <li><i class="fa-solid fa-house"></i></li>
+                    <li>home</li>
+                </ul>
+                <ul class="nav-ul three">
+                    <li><i class="fa-solid fa-magnifying-glass"></i></li>
+                    <li>search</li>
+                </ul>
+            </div>
+            <div class="library">
+                <div class="lib-front">
+                    <div class="lib-item1">
+                        <span><img src="/assets/lib-icon1.jpg"></span>
+                        <span>your library</span>
+                    </div>
+                    <div class="lib-item2">
+                        <span><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                </div>
+                <!-- <div class="main-lib-box"> -->
+                <div class="lib-box">
+                    <p class="lib-p" id="p1">create your first playlist</p>
+                    <p class="lib-p" id="p2">it's easy,we will help you</p>
+                    <button class="lib-btn">create playlist</button>
+                </div>
+                <div class="lib-box">
+                    <p class="lib-p" id="p1">Let's Follow Some Podkasts to Follow</p>
+                    <p class="lib-p" id="p2">We will keep you updated on new episodes</p>
+                    <button class="lib-btn">Browse Podkasts</button>
+                </div>
+                <!-- <div class="lib-box">
+                    <p class="lib-p" id="p1">create your first playlist</p>
+                    <p class="lib-p" id="p2">it's easy,we will help you</p>
+                    <button class="lib-btn">create playlist</button>
+                </div>
+                </div> -->
+                <div class="lib-box2"></div>
+                <div class="lib-flex">
+                    <a href="#">legal</a>
+                    <a href="#">privacy policy</a>
+                    <a href="#">privacy center</a>
+                    <a href="#">cookies</a>
+                    <a href="#">about us</a>
+                    <a href="#">accessibility</a>
+                    <a href="#">cookies</a>
+                </div>
+                <button class="lib-btn2">
+                    <span><i class="fa-solid fa-globe"></i></span>
+                    <span>english</span>
+                </button>
+            </div>
+        </div>
+        <div class="content-main">
+            <div class="main-nav">
+                <div class="main-nav-item1">
+                    <div class="main-nav-item1-icon">
+                        <span><i class="fa-solid fa-angle-left"></i></span>
+                    </div>
+                    <div class="main-nav-item1-icon">
+                        <span><i class="fa-solid fa-angle-right"></i></span>
+                    </div>
+                </div>
+                <div class="main-nav-item2">
+                    <span>premium</span>
+                    <span>support</span>
+                    <span>download</span>
+                    <span id="special-icon">|</span>
+                    <span>sign up</span>
+                </div>
+                <button class="main-nav-btn">log in</button>
+            </div>
+            <div class="main-heading">
+            <h3 class="main-h3">spotify playlist</h3>
+            <a href="#" id="main-a">show all</a>
+        </div>
+        <div class="main-container">
+            <div class="card">
+                <img src="/assets/jung.jpg">
+                <h4>today's top hits</h4>
+                <span>jung cook is top of the hottest 50</span>
+            </div>
+            <div class="card">
+                <img src="/assets/rap.jpg">
+                <h4>rap cavier</h4>
+                <span>new music from turbo and gunna, rav and ...</span>
+            </div>
+            <div class="card">
+                <img src="/assets/allout.jpg">
+                <h4>all out 2010's</h4>
+                <span>the biggest songs of the 2010's</span>
+            </div>
+            <div class="card">
+                <img src="/assets/classic.jpg">
+                <h4>rock classics</h4>
+                <span>rock classics & epic songs continue to ..</span>
+            </div>
+            <div class="card">
+                <img src="/assets/chill.jpg">
+                <h4>chill hits</h4>
+                <span>kick back to the best new and chill..</span>
+            </div>
+        </div>
+        <div class="/assets/main-heading">
+            <h3 class="main-h3">Trending Songs</h3>
+            <a href="#" id="main-a">show all</a>
+        </div>
+        <div class="main-container">
+            <div class="card">
+                <img src="/assets/card2img.jpeg">
+                <h4>Mahiya Sona</h4>
+                <span>Adnan Sami, Sunaina Singh, Sahil Kumar</span>
+            </div>
+            <div class="card">
+                <img src="/assets/card4img.jpeg">
+                <h4>Naa Ready</h4>
+                <span>: Vijay, Asal Kolaar, Anirudh Ravichander</span>
+            </div>
+            <div class="card">
+                <img src="/assets/card7-img.jpeg">
+                <h4>I'm Done.-I Popstar:Vol.1</h4>
+                <span>Mann Panu</span>
+            </div>
+            <div class="card">
+                <img src="/assets/card8-img.jpg">
+                <h4>Can't Be Us</h4>
+                <span>Prem Dhillon,Sudhesh kumari,The Kidd</span>
+            </div>
+            <div class="card">
+                <img src="/assets/card9-img.jpeg">
+                <h4>Deewaniyat(From Ek DEEWANE KI...)</h4>
+                <span>Vishal Mishra,Kaushik-Guddu,Kunaal Vermaa</span>
+            </div>
+        </div>
+           <div class="main-heading">
+            <h3 class="main-h3">Popular Artists</h3>
+            <a href="#" id="main-a">show all</a>
+        </div>
+        <div class="main-container">
+            <div class="card">
+                <img src="/assets/pritam.jpeg">
+                <h4>Pritam</h4>
+                <span>Artist</span>
+            </div>
+            <div class="card">
+                <img src="/assets/rahman.jpeg">
+                <h4>A.R.Rehman</h4>
+                <span>Artist</span>
+            </div>
+            <div class="card">
+                <img src="/assets/arijit.jpg">
+                <h4>Arijit Singh</h4>
+                <span>Artist</span>
+            </div>
+            <div class="card">
+                <img src="/assets/Honey-Singh-.jpg">
+                <h4>Yo Yo Honey Singh</h4>
+                <span>Artist</span>
+            </div>
+            <div class="card">
+                <img src="/assets/vishal.jpeg">
+                <h4>Vishal&Shekhar</h4>
+                <span>Artist</span>
+            </div>
+        </div>
+           <div class="main-heading">
+            <h3 class="main-h3">Popular albums and singles</h3>
+            <a href="#" id="main-a">show all</a>
+        </div>
+        <div class="main-container">
+            <div class="card">
+                <img src="/assets/Aashiqui_2.jpg">
+                <h4>Ashiqui 2</h4>
+                <span>Mithoon,Ankit Tiwari,Jeet Gannguli </span>
+            </div>
+            <div class="card">
+                <img src="/assets/yjhd.jpeg">
+                <h4>Yeh Jwaani Hai Deewani</h4>
+                <span> pritam</span>
+            </div>
+            <div class="card">
+                <img src="/assets/sanam-teri-kasam.jpg">
+                <h4>Sanam Teri Kasam(Original Motion...)</h4>
+                <span>Himesh Reshamiya,Sameer Anjaan,Subrat...</span>
+            </div>
+            <div class="card">
+                <img src="/assets/animal.jpeg">
+                <h4>Animal</h4>
+                <span>Harshavardhan Rameshwar, Vishal Mishra, Bhupinder Babbal</span>
+            </div>
+            <div class="card">
+                <img src="/assets/finding-her.jpg">
+                <h4>Finding Her</h4>
+                <span>Kushagra,Bharath,Saahial</span>
+            </div>
+        </div>
+           <div class="main-heading">
+            <h3 class="main-h3">Popular Radio</h3>
+            <a href="#" id="main-a">show all</a>
+        </div>
+        <div class="main-container">
+            <div class="card">
+                <img src="/assets/arijit-radio.jpeg">
+                <span>With Sachin-Jigar,Jeet Ganngulli,Atif Aslam an..</span>
+            </div>
+            <div class="card">
+                <img src="/assets/kk.jpeg">
+                <span>With Pritam,Shankar-Ehsaan-Loy,Vishaal-...</span>
+            </div>
+            <div class="card">
+                <img src="/assets/shreya.jpeg">
+                <span>With A.R.Rehman,Atif Aslam and..</span>
+            </div>
+            <div class="card">
+                <img src="/assets/Drake1.jpeg">
+                <span>With Larry Fleet, Elvie Shane, Dillon Carmichael and more</span>
+            </div>
+            <div class="card">
+                <img src="/assets/diljit.jpeg">
+                <span>With Karan Aujla,Shubh,Sidhu Moose wala and..</span>
+            </div>
+        </div>
+           <div class="main-heading">
+            <h3 class="main-h3">Featured Charts</h3>
+            <a href="#" id="main-a">show all</a>
+        </div>
+        <div class="main-container">
+            <div class="card">
+                <img src="/assets/card5img.jpeg">
+                <span>Your Weekly Update of the Most Played Tracks</span>
+            </div>
+            <div class="card">
+                <img src="/assets/card6img.jpeg">
+                <span>Your Weekly Update of the Most Played Tracks</span>
+            </div>
+            <div class="card">
+                <img src="/assets/card1img.jpeg">
+                <span>Your Daily Update of the Most Played Tracks</span>
+            </div>
+            <div class="card">
+                <img src="/assets/top-50.jpg">
+                <span>Your Weekly Update of the Most Played Tracks</span>
+            </div>
+            <div class="card">
+                <img src="/assets/viral-50.jpeg">
+                <span>Your Weekly Update of the Most Played Tracks</span>
+            </div>
+        </div>
+        <hr>
+        <div class="main-info">
+            <div class="main-info1-category">
+                <span>company</span>
+                <a href="#">about</a>
+                <a href="#">jobs</a>
+                <a href="#">for the record</a>
+            </div>
+            <div class="main-info1-category">
+                <span>communities</span>
+                <a href="#">for artist</a>
+                <a href="#">developers</a>
+                <a href="#">advertising</a>
+                <a href="#">investors</a>
+                <a href="#">vendors</a>
+            </div>
+            <div class="main-info1-category">
+                <span>useful links</span>
+                <a href="#">support</a>
+                <a href="#">mobile apps</a>
+            </div>
+            <div class="main-info-icon">
+                <div><i class="fa-brands fa-instagram"></i></div>
+                <div><i class="fa-brands fa-twitter"></i></div>
+                <div><i class="fa-brands fa-facebook"></i></div>
+            </div>
+        </div>
+        <hr>
+        <div class="main-footer">&copy;2023 spotify </div>
+    </div>
+    <div class="music-player">
+        <div class="album">
+            <div id="song"></div>
+            <p>
+            <span>papa meri..</span><br>
+            <span>Sonu nigam</span>
+            </p>
+           <i class="fa-regular fa-heart"></i>
+           <i class="fa-solid fa-radio"></i>
+        </div>
+        <div class="player">
+            <div class="player-controls">
+                <img src="/assets/player_icon1.png" class="player-control-icon">
+                <img src="/assets/player_icon2.png" class="player-control-icon">
+                <img src="/assets/player_icon3.png" class="player-control-icon" style="height: 2rem;opacity:1">
+                <img src="/assets/player_icon4.png" class="player-control-icon">
+                <img src="/assets/player_icon5.png" class="player-control-icon">
+            </div>
+            <div class="playback-bar">
+                <span>00:00</span>
+                <input type="range" min="0" max="100" class="progress-bar" step="1">
+                <span>3:33</span>
+            </div>
+        </div>
+        <div class="controls">
+           <img src="/assets/play-icon.png">
+            <img src="/assets/volume1.png">
+            <img src="/assets/mike.png">
+            <img src="/assets/music-setting.png">
+            <div id="player"></div>
+        </div>
+    </div>
+
+</body>
+
+</html>
