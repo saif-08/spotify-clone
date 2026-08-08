@@ -618,10 +618,8 @@ hr{
  
 
 
-/* ==========================================
-   Responsive media query (600px - 1000px)
-   Minimal changes as requested
-   ========================================== */
+/* media queries for responsiveness */
+
 @media(max-width: 932px){
   .main-nav {
         position: sticky;
